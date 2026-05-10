@@ -1,3 +1,4 @@
+console.log("JavaScript file is connected!");
 const button = document.getElementById("theme-btn");
 const body = document.body;
 
